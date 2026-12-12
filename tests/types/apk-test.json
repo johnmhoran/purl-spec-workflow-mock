@@ -31,7 +31,7 @@
       "expected_message": null
     },
     {
-      "test_case_id": "apkk-003",
+      "test_case_id": "apk-003",
       "description": "Build test  for PURL type: apk",
       "test_group": "required",
       "test_type": "build",
