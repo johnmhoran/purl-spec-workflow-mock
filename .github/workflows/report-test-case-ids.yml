@@ -34,4 +34,4 @@ jobs:
           python-version: "3.10"
 
       - name: Check test_case_id values and report issues
-        run: python scripts/add_test_case_ids.py tests
+        run: python etc/scripts/add_test_case_ids.py tests
