@@ -62,7 +62,7 @@
       "expected_message": "permitted_characters"
     },
     {
-      "test_case_id": "chrome-extension-0007",
+      "test_case_id": "chrome-extension-007",
       "description": "invalid chrome purl (version: invalid characters)",
       "test_group": "required",
       "test_type": "parse",

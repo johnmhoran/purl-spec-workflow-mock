@@ -69,7 +69,7 @@
       "expected_message": null
     },
     {
-      "test_case_id": "apk-007",
+      "test_case_id": "apk-005",
       "description": "Roundtrip test for PURL type: apk",
       "test_group": "required",
       "test_type": "validate",
