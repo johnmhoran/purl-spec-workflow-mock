@@ -1,0 +1,69 @@
+# 2026-04-18 13:18:15 (PT) Saturday.  Primarily from ChatGPT after vetting the other 4 bots.
+# -------------------------------
+# Python bytecode / cache
+# -------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# -------------------------------
+# Virtual environments
+# -------------------------------
+.venv/
+venv/
+env/
+ENV/
+
+# -------------------------------
+# Environment / secrets
+# -------------------------------
+.env
+.env.*
+
+# -------------------------------
+# Jupyter
+# -------------------------------
+.ipynb_checkpoints/
+
+# -------------------------------
+# Testing / coverage
+# -------------------------------
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# -------------------------------
+# Type checking / linting caches
+# -------------------------------
+.mypy_cache/
+.ruff_cache/
+
+# -------------------------------
+# Build / packaging (lightweight)
+# -------------------------------
+dist/
+build/
+*.egg-info/
+
+# -------------------------------
+# Logs / temp files
+# -------------------------------
+*.log
+*.tmp
+*.bak
+*~
+.DS_Store
+
+# -------------------------------
+# Editors / IDEs
+# -------------------------------
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+
+# -------------------------------
+# OS / misc
+# -------------------------------
+Thumbs.db

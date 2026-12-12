@@ -1,0 +1,25 @@
+{
+  "$schema": "https://packageurl.org/purl-schemas/purl-test.schema-0.2.json",
+  "tests": [
+    {
+      "test_case_id": "specification-001",
+      "description": "a scheme is always required",
+      "test_group": "required",
+      "test_type": "parse",
+      "input": "EnterpriseLibrary.Common@6.0.1304",
+      "expected_output": null,
+      "expected_failure": true,
+      "expected_message": "Should fail to parse a PURL from invalid purl input"
+    },
+    {
+      "test_case_id": "specification-002",
+      "description": "a scheme is always required",
+      "test_group": "required",
+      "test_type": "parse",
+      "input": "EnterpriseLibrary.Common@6.0.1304",
+      "expected_output": null,
+      "expected_failure": true,
+      "expected_message": "Should fail to parse a PURL from invalid canonical purl input"
+    }
+  ]
+}
