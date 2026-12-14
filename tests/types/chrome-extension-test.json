@@ -42,7 +42,7 @@
       "expected_message": "permitted_characters"
     },
     {
-      "test_case_id": "chrome-extension-005",
+      "test_case_id": "chrome-extension-0055",
       "description": "invalid chrome purl (name: wrong length)",
       "test_group": "required",
       "test_type": "parse",
