@@ -80,7 +80,7 @@
     },
     {
       "test_case_id": "apk-006",
-      "description": "Build test  for PURL type: apk",
+      "description": "Build test for PURL type: apk",
       "test_group": "required",
       "test_type": "build",
       "input": {
